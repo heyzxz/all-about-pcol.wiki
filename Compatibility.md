@@ -18,4 +18,4 @@ No specific requirement. Unlike other games, a WebGL based game usually doesn't 
 Browsers with **WebGL 2.0 supported** are recommended. See [here](https://caniuse.com/#search=webgl2) to know which.
 
 ## More
-For more informations about improving gaming performance, please see [this wiki](todo)
+For more informations about improving gaming performance, please see [this wiki](https://github.com/heyzxz/all-about-pcol/wiki/Tips-for-improving-gaming-performance)
