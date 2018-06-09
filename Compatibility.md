@@ -15,7 +15,7 @@ More browsers will be supported in the future.
 No specific requirement. Unlike other games, a WebGL based game usually doesn't require you to have a specific graphics card or driver, browser handles it. So basically most of the normal level GPUs should be good (unless your browser isn't compatible well with your GPU). 
 
 ## Recommendation
-Browsers with **WebGL 2.0 supported** are recommended. See [here](https://caniuse.com/#search=webgl2) to know which.
+**WebGL 2.0 supported** browsers are recommended. See [here](https://caniuse.com/#search=webgl2) to know which.
 
 ## More
 For more informations about improving gaming performance, please see [this wiki](https://github.com/heyzxz/all-about-pcol/wiki/Tips-for-improving-gaming-performance)
