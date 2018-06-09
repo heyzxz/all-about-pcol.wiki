@@ -1,1 +1,1 @@
-Welcome to the all-about-pcol wiki!
+[Compatibility](https://github.com/heyzxz/all-about-pcol/wiki/Compatibility)
