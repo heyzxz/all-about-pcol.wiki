@@ -6,7 +6,7 @@ Generally, WebGL 2.0 supported browsers should have better performance than the 
 
 ### 2. Reduce the resource usage.
 You can achieve this by:
-* Close any other browser tabs/windows as possible, as each of them will take a piece of computation resources of your browser.
+* Close any other browser tabs/windows as possible, since each of them will take a piece of computation resources of your browser.
 * Close any other unused softwares.
 
 ### 3. Reduce the size of the browser window.
