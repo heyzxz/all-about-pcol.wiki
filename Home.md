@@ -1,1 +1,2 @@
 **[Compatibility](https://github.com/heyzxz/all-about-pcol/wiki/Compatibility)**
+**[Tips for improving gaming performance](https://github.com/heyzxz/all-about-pcol/wiki/Tips-for-improving-gaming-performance)**
