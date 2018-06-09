@@ -1,4 +1,4 @@
-If you find the gaming performance is low on your device, here are some tips may helpful for you.
+If you find the gaming performance is low on your device, here are some tips may be helpful for you.
 ### 1. Try different browsers. 
 See [Compatibility](https://github.com/heyzxz/all-about-pcol/wiki/Compatibility) for all the supported browsers, try each of them (with the latest version) and see if any one could work better.
 
