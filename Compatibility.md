@@ -1,4 +1,3 @@
-# Compatibility
 As PCOL is WebGL based, the compatibility depends on two things - the browser and the GPU.
 
 ## Browsers
