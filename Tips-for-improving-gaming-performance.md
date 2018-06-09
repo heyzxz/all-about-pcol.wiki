@@ -10,7 +10,7 @@ You can achieve this by:
 * Close any other unused softwares.
 
 ### 3. Reduce the size of the browser window.
-Use smaller window size can significantly improve game performance. Since the total number of rendering pixels gets reduced, your GPU will work faster, and you will get a higher game FPS. This is especially useful if your GPU isn't powerful enough.
+Use smaller window size can significantly improve your game FPS. Since the total number of rendering pixels gets reduced, your GPU will work faster. It is useful if your game is a little bit jerky but not too much.
 
 ### 4. Keep the temperature low.
 Games (especially 3D games) are usually computation heavy tasks, which may lead to the temperature of your hardware getting higher. Too much higher temperature could temporarily slow down both of your CPU and GPU (because of some kind of system protection mechanism), and then the game may goes to jerky. To prevent this, there are couple of things you can do:
