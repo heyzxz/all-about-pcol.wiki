@@ -1,6 +1,6 @@
 If you find the FPS is low on your device, here are some tips:
 ### 1. Try another browser. 
-See [Compatibility](https://github.com/heyzxz/all-about-pcol/wiki/Compatibility) for all the supported browsers, try each of them (with the latest version) and see if any one could work better.
+See [Compatibility](https://github.com/heyzxz/all-about-pcol/wiki/Compatibility) for all the supported browsers, try each of them (with the latest version) and see if any could work better.
 
 Generally, WebGL 2.0 supported browsers should have better performance than the others, but please note that some other factors may also have effects on your gaming performance. Such as your graphics card, drivers, system, and the GPU compatibility with the browsers... So you'd better take a try for all the supported browsers, not only just the WebGL 2.0 supported ones.
 
